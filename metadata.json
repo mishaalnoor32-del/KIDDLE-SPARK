@@ -1,0 +1,6 @@
+{
+  "name": "KiddieSpark",
+  "description": "An interactive, playful learning environment for toddlers and kindergarteners to explore alphabets, numbers, reading, tracing, coloring, and shapes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: hsl(40 100% 97%);
+  --color-foreground: hsl(240 30% 20%);
+  --color-card: hsl(0 0% 100%);
+  --color-card-foreground: hsl(240 30% 20%);
+  --color-primary: #D6286B;
+  --color-primary-foreground: #FFFFFF;
+  --color-secondary: #FFD93D;
+  --color-secondary-foreground: #242442;
+  --color-muted: hsl(40 30% 94%);
+  --color-muted-foreground: hsl(240 12% 40%);
+  --color-accent: #1E824C;
+  --color-accent-foreground: #FFFFFF;
+  --color-destructive: #DC2626;
+  --color-destructive-foreground: #FFFFFF;
+  --color-border: hsl(240 20% 85%);
+  --color-kid-pink: #D6286B;
+  --color-kid-yellow: #FFD93D;
+  --color-kid-green: #1E824C;
+  --color-kid-blue: #1D6FE8;
+  --color-kid-purple: #7C3AED;
+  --color-kid-orange: #FF9F45;
+  --color-kid-amber-text: #B45309;
+  --font-display: "Fredoka", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Fredoka", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --background: 40 100% 97%;
+  --foreground: 240 30% 20%;
+  --card: 0 0% 100%;
+  --primary: 337 69% 50%;
+  --secondary: 50 100% 62%;
+  --muted: 40 30% 94%;
+  --muted-foreground: 240 12% 40%;
+  --accent: 148 63% 31%;
+  --border: 240 20% 85%;
+}
+
+html,
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: "Fredoka", ui-sans-serif, system-ui, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-user-select: none;
+  user-select: none;
+  caret-color: transparent;
+  cursor: default;
+  overscroll-behavior: none;
+  margin: 0;
+}
+
+input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+textarea,
+[contenteditable="true"] {
+  -webkit-user-select: text;
+  user-select: text;
+  caret-color: auto;
+  cursor: text;
+}
+
+button,
+a,
+[role="button"],
+input[type="range"] {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid #D6286B;
+  outline-offset: 2px;
+}
+
+.font-display {
+  font-family: "Fredoka", ui-sans-serif, system-ui, sans-serif;
+}
+
+.kid-shadow {
+  box-shadow: 0 8px 0 rgba(0, 0, 0, 0.06), 0 12px 24px -8px rgba(0, 0, 0, 0.15);
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float {
+  animation: 3s ease-in-out infinite float;
+}
+
+.no-select {
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float {
+    animation: none;
+  }
+}
